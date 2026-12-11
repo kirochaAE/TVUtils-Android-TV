@@ -1,0 +1,12 @@
+/.dart_tool/
+/.release-assets/
+.DS_Store
+*.apk
+!/assets/clean_your_tv/tvutils-home.apk
+!/assets/mirror_receiver/TVUtilsMirror-release.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+key.properties
+local.properties
